@@ -1,0 +1,85 @@
+# Official-repo packages for the dotfiles (caelestia branch).
+# Install with: sudo pacman -S --needed - < packages.txt
+#
+# Not included here (install manually):
+#   - Caelestia shell + CLI: follow upstream manual installation docs
+#     (https://github.com/caelestia-dots/shell and .../cli). Their AUR packages
+#     and the `caelestia install` dots deployer are NOT used.
+#   - Optional AUR apps/theme extras you may have used with Caelestia:
+#     qtengine, darkly-bin, papirus-folders, quickshell-git,
+#     vscodium-bin, spotify, spicetify-cli, spicetify-marketplace-bin,
+#     zen-browser-bin, equibop-bin, todoist-appimage, pwvucontrol, ...
+#     These are ordinary apps/tools, unrelated to tracking dotfiles.
+
+# Hyprland session
+hyprland
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-gtk
+uwsm
+hyprpicker
+
+# Shell, terminal, prompt
+fish
+foot
+starship
+eza
+zoxide
+direnv
+bat
+ripgrep
+jq
+lazygit
+trash-cli
+ydotool
+
+# Auth, network, audio, clipboard
+gnome-keyring
+polkit-gnome
+networkmanager
+bluez
+bluez-utils
+pipewire
+pipewire-pulse
+pipewire-audio
+pipewire-alsa
+pipewire-jack
+wireplumber
+wl-clipboard
+cliphist
+
+# TUI / CLI tools
+fastfetch
+btop
+micro
+thunar
+
+# Fonts
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
+ttf-jetbrains-mono-nerd
+ttf-cascadia-code-nerd
+
+# Theming plumbing
+adw-gtk-theme
+papirus-icon-theme
+frameworkintegration
+
+# Qt modules
+qt6-5compat
+qt6-multimedia
+qt6-multimedia-ffmpeg
+qt6-shadertools
+qt6-svg
+
+# Apps
+firefox
+code
+zed
+neovim
+
+# Misc
+curl
+git
+stow
+xdg-user-dirs

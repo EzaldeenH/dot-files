@@ -1,0 +1,20 @@
+{
+    "appearance": {
+        "transparency": {
+            "enabled": true
+        }
+    },
+    "background": {
+        "wallpaperEnabled": true
+    },
+    "services": {
+        "weatherLocation": "Damascus",
+        "weatherUnits": "Celsius"
+    },
+    "paths": {
+        "sessionGif": "/home/ezzo/Pictures/shutdown menue/giphy.gif"
+    },
+    "general": {
+        "sessionGifSpeed": 1.0
+    }
+}
